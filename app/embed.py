@@ -11,4 +11,4 @@ texts = [c["text"] for c in chunks]
 vectors = model.encode(texts, normalize_embeddings=True, show_progress_bar=True)
 np.save("embeddings.npy", vectors)
 
-print(vectors.shape)
+print(len(chunks), "chunks ->", vectors.shape)
